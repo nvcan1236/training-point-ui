@@ -13,12 +13,13 @@
   .post-images .swiper {
     width: 50%;
     color: #333;
+    --swiper-navigation-color: #000;
   }
 
-  .post-images .swiper-button-prev::after,
-  .post-images .swiper-button-next::after {
-    color: #000;
-    font-size: 16px;
+  .post-images .swiper-button-prev .swiper-navigation-icon,
+  .post-images .swiper-button-next .swiper-navigation-icon {
+    width: 16px;
+    height: 16px;
   }
   td {
     padding: 8px 16px;
